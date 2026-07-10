@@ -1,1 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Jura:wght@300..700&family=Love+Light&family=Orbitron:wght@400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Stick+No+Bills:wght@200..800&display=swap');
 @import "tailwindcss";
+@theme {
+ --color-olive-bark: #585123;
+  --color-olive-bark-100: #121007;
+  --color-olive-bark-200: #23200e;
+  --color-olive-bark-300: #353015;
+  --color-olive-bark-400: #46401c;
+  --color-olive-bark-500: #585123;
+  --color-olive-bark-600: #8f8339;
+  --color-olive-bark-700: #bdaf59;
+  --color-olive-bark-800: #d3ca90;
+  --color-olive-bark-900: #e9e4c8;
+
+  /* Honey Bronze */
+  --color-honey-bronze: #eec170;
+  --color-honey-bronze-100: #3f2c07;
+  --color-honey-bronze-200: #7e570f;
+  --color-honey-bronze-300: #bd8316;
+  --color-honey-bronze-400: #e7a833;
+  --color-honey-bronze-500: #eec170;
+  --color-honey-bronze-600: #f2cf8e;
+  --color-honey-bronze-700: #f5dbaa;
+  --color-honey-bronze-800: #f8e7c6;
+  --color-honey-bronze-900: #fcf3e3;
+
+  /* Sandy Brown */
+  --color-sandy-brown: #f2a65a;
+  --color-sandy-brown-100: #3d2105;
+  --color-sandy-brown-200: #7b420a;
+  --color-sandy-brown-300: #b8630f;
+  --color-sandy-brown-400: #ed851d;
+  --color-sandy-brown-500: #f2a65a;
+  --color-sandy-brown-600: #f4b87b;
+  --color-sandy-brown-700: #f7c99c;
+  --color-sandy-brown-800: #fadbbd;
+  --color-sandy-brown-900: #fcedde;
+
+  /* Atomic Tangerine */
+  --color-atomic-tangerine: #f58549;
+  --color-atomic-tangerine-100: #3c1703;
+  --color-atomic-tangerine-200: #782e06;
+  --color-atomic-tangerine-300: #b44509;
+  --color-atomic-tangerine-400: #f05c0d;
+  --color-atomic-tangerine-500: #f58549;
+  --color-atomic-tangerine-600: #f79d6c;
+  --color-atomic-tangerine-700: #f9b591;
+  --color-atomic-tangerine-800: #fbceb5;
+  --color-atomic-tangerine-900: #fde6da;
+
+  /* Brandy */
+  --color-brandy: #772f1a;
+  --color-brandy-100: #170905;
+  --color-brandy-200: #2f130a;
+  --color-brandy-300: #461c0f;
+  --color-brandy-400: #5e2615;
+  --color-brandy-500: #772f1a;
+  --color-brandy-600: #b14727;
+  --color-brandy-700: #d76b4a;
+  --color-brandy-800: #e59c87;
+  --color-brandy-900: #f2cec3;
+
+  /* Semantic aliases */
+  --color-primary: var(--color-atomic-tangerine);
+  --color-secondary: var(--color-honey-bronze);
+  --color-accent: var(--color-sandy-brown);
+  --color-background: var(--color-olive-bark-100);
+  --color-surface: var(--color-olive-bark-300);
+  --color-text: var(--color-honey-bronze-900);
+  --color-muted: var(--color-honey-bronze-700);
+  --color-border: var(--color-brandy-600);
+
+  --font-dynapuff: "DynaPuff", cursive;
+  --font-exo: "Exo 2", sans-serif;
+  --font-jura: "Jura", sans-serif;
+  --font-love-light: "Love Light", cursive;
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-raleway: "Raleway", sans-serif;
+  --font-space-grotesk: "Space Grotesk", sans-serif;
+  --font-stick: "Stick No Bills", sans-serif;
+}

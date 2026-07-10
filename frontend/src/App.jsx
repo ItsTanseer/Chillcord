@@ -14,7 +14,9 @@ function App() {
   const [roomname, setRoomName] = useState("")
   return (
     <>
-      <h1>Chat app</h1>
+    
+
+    
       <SocketContext.Provider value={socket}>
         <Routes>
         <Route path='/joinroom' element={<JoinRoom username={username} room={roomname} setRoom={setRoomName}/>}/>
@@ -24,6 +26,7 @@ function App() {
     </Routes>
       </SocketContext.Provider>
       
+    
       
     </>
   )

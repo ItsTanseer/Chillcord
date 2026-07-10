@@ -30,6 +30,7 @@ io.on("connection", (socket) => {
             }
             socket.join(data.roomname)
             console.log(data.username, ' joined room ', data.roomname);
+            io.emit("userjoinedroom", {"username":data.username, "roomname":data.roomname})
         }
         catch (err) {
             console.log("Error while joining room", err.message);
@@ -48,6 +49,10 @@ io.on("connection", (socket) => {
     socket.on("leaveroom", (data)=> {
         socket.leave(data.roomname)
         console.log('User', data.username, ' left the room ', data.roomname);
+        io.emit("userleftroom", {
+            "username":data.username,
+            "roomname":data.roomname
+        })
         
     })
 
